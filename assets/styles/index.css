@@ -1,0 +1,4 @@
+/* Подключение всех  css  файлов */
+@import "reset.css";
+@import "fonts.css";
+@import "style.css";
